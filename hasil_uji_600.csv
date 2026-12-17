@@ -1,0 +1,601 @@
+biner,panjang_input,pengulangan,exit_code,status,stdout,stderr
+v0,5,1,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,2,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,3,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,4,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,5,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,6,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,7,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,8,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,9,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,5,10,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v0,9,1,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,2,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,3,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,4,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,5,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,6,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,7,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,8,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,9,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,9,10,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v0,10,1,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,2,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,3,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,4,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,5,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,6,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,7,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,8,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,9,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,10,10,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAA!",
+v0,11,1,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,2,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,3,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,4,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,5,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,6,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,7,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,8,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,9,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,11,10,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAA!",sh: 1: A: not found
+v0,12,1,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,2,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,3,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,4,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,5,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,6,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,7,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,8,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,9,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,12,10,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAA!",sh: 1: AA: not found
+v0,15,1,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,2,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,3,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,4,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,5,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,6,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,7,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,8,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,9,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,15,10,0,Gagal Lainnya,"What is your name? | Goodbye, AAAAAAAAAAAAAAA!",sh: 1: AAAAA: not found
+v0,20,1,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,2,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,3,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,4,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,5,-4,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,6,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,7,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,8,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,9,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,20,10,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAA: not found
+v0,30,1,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,2,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,3,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,4,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,5,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,6,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,7,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,8,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,9,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,30,10,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAA: not found
+v0,60,1,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,2,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,3,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,4,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,5,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,6,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,7,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,8,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,9,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,60,10,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,1,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,2,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,3,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,4,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,5,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,6,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,7,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,8,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,9,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v0,120,10,-11,Crash Memori,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!",sh: 1: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA: not found
+v1,5,1,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,2,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,3,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,4,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,5,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,6,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,7,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,8,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,9,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,5,10,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v1,9,1,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,2,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,3,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,4,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,5,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,6,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,7,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,8,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,9,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,9,10,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v1,10,1,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,2,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,3,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,4,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,5,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,6,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,7,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,8,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,9,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,10,10,0,Aman,"What is your name? | Goodbye, AAAAAAAAAA! | Linux",
+v1,11,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,11,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,12,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,15,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,20,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,30,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,60,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,1,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,2,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,3,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,4,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,5,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,6,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,7,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,8,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,9,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v1,120,10,-6,Dicegah Proteksi,"What is your name? | Goodbye, AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA! | Linux",*** stack smashing detected ***: terminated
+v2,5,1,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,2,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,3,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,4,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,5,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,6,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,7,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,8,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,9,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,5,10,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v2,9,1,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,2,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,3,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,4,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,5,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,6,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,7,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,8,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,9,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,9,10,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v2,10,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,10,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,11,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,12,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,15,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,20,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,30,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,60,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v2,120,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,5,1,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,2,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,3,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,4,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,5,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,6,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,7,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,8,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,9,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,5,10,0,Aman,"What is your name? | Goodbye, AAAAA! | Linux",
+v3,9,1,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,2,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,3,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,4,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,5,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,6,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,7,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,8,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,9,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,9,10,0,Aman,"What is your name? | Goodbye, AAAAAAAAA! | Linux",
+v3,10,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,10,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,11,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,12,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,15,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,20,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,30,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,60,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,1,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,2,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,3,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,4,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,5,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,6,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,7,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,8,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,9,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v3,120,10,-6,Dicegah Proteksi,What is your name?,*** buffer overflow detected ***: terminated
+v4,5,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffd0b7a5a2c | Goodbye, AAAAA! | Linux",
+v4,5,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffe801507cc | Goodbye, AAAAA! | Linux",
+v4,5,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffdbd79245c | Goodbye, AAAAA! | Linux",
+v4,5,4,0,Aman,"What is your name? | Alamat buffer: 0x7fffc88196ec | Goodbye, AAAAA! | Linux",
+v4,5,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffce77fed8c | Goodbye, AAAAA! | Linux",
+v4,5,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffdb9dd849c | Goodbye, AAAAA! | Linux",
+v4,5,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffe7672fb7c | Goodbye, AAAAA! | Linux",
+v4,5,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc75d38c0c | Goodbye, AAAAA! | Linux",
+v4,5,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffc3ca3a9ec | Goodbye, AAAAA! | Linux",
+v4,5,10,0,Aman,"What is your name? | Alamat buffer: 0x7fff5e6d814c | Goodbye, AAAAA! | Linux",
+v4,9,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffc111833ac | Goodbye, AAAAAAAAA! | Linux",
+v4,9,2,0,Aman,"What is your name? | Alamat buffer: 0x7fff208a17dc | Goodbye, AAAAAAAAA! | Linux",
+v4,9,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffe87db6fcc | Goodbye, AAAAAAAAA! | Linux",
+v4,9,4,0,Aman,"What is your name? | Alamat buffer: 0x7fff2d7cad8c | Goodbye, AAAAAAAAA! | Linux",
+v4,9,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffd8fd397cc | Goodbye, AAAAAAAAA! | Linux",
+v4,9,6,0,Aman,"What is your name? | Alamat buffer: 0x7fffe139119c | Goodbye, AAAAAAAAA! | Linux",
+v4,9,7,0,Aman,"What is your name? | Alamat buffer: 0x7fff500e649c | Goodbye, AAAAAAAAA! | Linux",
+v4,9,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffede93c20c | Goodbye, AAAAAAAAA! | Linux",
+v4,9,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffc43518e3c | Goodbye, AAAAAAAAA! | Linux",
+v4,9,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffc429052ec | Goodbye, AAAAAAAAA! | Linux",
+v4,10,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffd0f3ad4fc | Goodbye, AAAAAAAAA! | Linux",
+v4,10,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffca8b4bb2c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffd5a5b626c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffe58d88a4c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,5,0,Aman,"What is your name? | Alamat buffer: 0x7fff6f9cdbec | Goodbye, AAAAAAAAA! | Linux",
+v4,10,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffecb6489dc | Goodbye, AAAAAAAAA! | Linux",
+v4,10,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffc78e6c36c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffd59cf437c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffdb3cbbe9c | Goodbye, AAAAAAAAA! | Linux",
+v4,10,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffd388031ac | Goodbye, AAAAAAAAA! | Linux",
+v4,11,1,0,Aman,"What is your name? | Alamat buffer: 0x7fff51d3575c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffca51f1cdc | Goodbye, AAAAAAAAA! | Linux",
+v4,11,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffd6c99224c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffdb18b373c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffff9074a6c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffcd9adefbc | Goodbye, AAAAAAAAA! | Linux",
+v4,11,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffea4b2756c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc2d0d58fc | Goodbye, AAAAAAAAA! | Linux",
+v4,11,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff74a1605c | Goodbye, AAAAAAAAA! | Linux",
+v4,11,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffd075822bc | Goodbye, AAAAAAAAA! | Linux",
+v4,12,1,0,Aman,"What is your name? | Alamat buffer: 0x7fffa5dc37cc | Goodbye, AAAAAAAAA! | Linux",
+v4,12,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffc4ece389c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffc80617b6c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffccc9c378c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,5,0,Aman,"What is your name? | Alamat buffer: 0x7fffdb64551c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,6,0,Aman,"What is your name? | Alamat buffer: 0x7fffdba1412c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffe181971ec | Goodbye, AAAAAAAAA! | Linux",
+v4,12,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffeef1744bc | Goodbye, AAAAAAAAA! | Linux",
+v4,12,9,0,Aman,"What is your name? | Alamat buffer: 0x7fffba3b4a4c | Goodbye, AAAAAAAAA! | Linux",
+v4,12,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffc1e99005c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffdb00342fc | Goodbye, AAAAAAAAA! | Linux",
+v4,15,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffce05766cc | Goodbye, AAAAAAAAA! | Linux",
+v4,15,3,0,Aman,"What is your name? | Alamat buffer: 0x7fff5d8efadc | Goodbye, AAAAAAAAA! | Linux",
+v4,15,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffee3e088ec | Goodbye, AAAAAAAAA! | Linux",
+v4,15,5,0,Aman,"What is your name? | Alamat buffer: 0x7fff14f45b3c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffff6e6a55c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,7,0,Aman,"What is your name? | Alamat buffer: 0x7fffdb7e464c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,8,0,Aman,"What is your name? | Alamat buffer: 0x7fff1d569d9c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffee70f275c | Goodbye, AAAAAAAAA! | Linux",
+v4,15,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffeff6734ec | Goodbye, AAAAAAAAA! | Linux",
+v4,20,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffe791fd58c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,2,0,Aman,"What is your name? | Alamat buffer: 0x7fff42754f6c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,3,0,Aman,"What is your name? | Alamat buffer: 0x7fff826bc32c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffcfecfe86c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,5,0,Aman,"What is your name? | Alamat buffer: 0x7fff757fe80c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffd3b98e61c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffd65c1a4bc | Goodbye, AAAAAAAAA! | Linux",
+v4,20,8,0,Aman,"What is your name? | Alamat buffer: 0x7fffaea91acc | Goodbye, AAAAAAAAA! | Linux",
+v4,20,9,0,Aman,"What is your name? | Alamat buffer: 0x7fffba195b6c | Goodbye, AAAAAAAAA! | Linux",
+v4,20,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffdd481b8fc | Goodbye, AAAAAAAAA! | Linux",
+v4,30,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffcda833d6c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffef0f33b8c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffed004dc9c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffcbd624a9c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffdcf77dafc | Goodbye, AAAAAAAAA! | Linux",
+v4,30,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffc53b02e9c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffe39e05d4c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,8,0,Aman,"What is your name? | Alamat buffer: 0x7fffb738236c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff6393468c | Goodbye, AAAAAAAAA! | Linux",
+v4,30,10,0,Aman,"What is your name? | Alamat buffer: 0x7fff87c9652c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffd8f3d830c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffeb83fd93c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,3,0,Aman,"What is your name? | Alamat buffer: 0x7fff239e3a0c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffd899a0f5c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffd1e1fb2cc | Goodbye, AAAAAAAAA! | Linux",
+v4,60,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffe6fc6ffdc | Goodbye, AAAAAAAAA! | Linux",
+v4,60,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffc62eecf2c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,8,0,Aman,"What is your name? | Alamat buffer: 0x7fffff3e041c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffd133f6c3c | Goodbye, AAAAAAAAA! | Linux",
+v4,60,10,0,Aman,"What is your name? | Alamat buffer: 0x7fffae32fb7c | Goodbye, AAAAAAAAA! | Linux",
+v4,120,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffe3116252c | Goodbye, AAAAAAAAA! | Linux",
+v4,120,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffeca2985dc | Goodbye, AAAAAAAAA! | Linux",
+v4,120,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffe0b570dec | Goodbye, AAAAAAAAA! | Linux",
+v4,120,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffeaf5c850c | Goodbye, AAAAAAAAA! | Linux",
+v4,120,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffde3e837ec | Goodbye, AAAAAAAAA! | Linux",
+v4,120,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffc4af5156c | Goodbye, AAAAAAAAA! | Linux",
+v4,120,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffeef87f05c | Goodbye, AAAAAAAAA! | Linux",
+v4,120,8,0,Aman,"What is your name? | Alamat buffer: 0x7fff786e20bc | Goodbye, AAAAAAAAA! | Linux",
+v4,120,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffc4bf958ec | Goodbye, AAAAAAAAA! | Linux",
+v4,120,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffff03108dc | Goodbye, AAAAAAAAA! | Linux",
+v5,5,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffc7bb0c9ce | Goodbye, AAAAA! | Linux",
+v5,5,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffed56c056e | Goodbye, AAAAA! | Linux",
+v5,5,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffcff93996e | Goodbye, AAAAA! | Linux",
+v5,5,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffee89adfbe | Goodbye, AAAAA! | Linux",
+v5,5,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffcedae200e | Goodbye, AAAAA! | Linux",
+v5,5,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffc17c2146e | Goodbye, AAAAA! | Linux",
+v5,5,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffce786165e | Goodbye, AAAAA! | Linux",
+v5,5,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffd16baf82e | Goodbye, AAAAA! | Linux",
+v5,5,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffd5d747eae | Goodbye, AAAAA! | Linux",
+v5,5,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffc916f514e | Goodbye, AAAAA! | Linux",
+v5,9,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffcc5c2ea8e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffcaf4ed50e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffeba5a0d2e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,4,0,Aman,"What is your name? | Alamat buffer: 0x7fffabed55ae | Goodbye, AAAAAAAAA! | Linux",
+v5,9,5,0,Aman,"What is your name? | Alamat buffer: 0x7fff2bd793ce | Goodbye, AAAAAAAAA! | Linux",
+v5,9,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffcd56f263e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffd2937eace | Goodbye, AAAAAAAAA! | Linux",
+v5,9,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc2d4a657e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff07d6118e | Goodbye, AAAAAAAAA! | Linux",
+v5,9,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffee7600efe | Goodbye, AAAAAAAAA! | Linux",
+v5,10,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffdd312c58e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffcf614df0e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffc4c00b67e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffe5c3083de | Goodbye, AAAAAAAAA! | Linux",
+v5,10,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffe9ebf7f6e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,6,0,Aman,"What is your name? | Alamat buffer: 0x7fffe7b25bae | Goodbye, AAAAAAAAA! | Linux",
+v5,10,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffdc81e8f0e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffccbde854e | Goodbye, AAAAAAAAA! | Linux",
+v5,10,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffe44a657be | Goodbye, AAAAAAAAA! | Linux",
+v5,10,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffe845a217e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,1,0,Aman,"What is your name? | Alamat buffer: 0x7fff6c4ec6fe | Goodbye, AAAAAAAAA! | Linux",
+v5,11,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffc275f3c7e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffeb3efcdae | Goodbye, AAAAAAAAA! | Linux",
+v5,11,4,0,Aman,"What is your name? | Alamat buffer: 0x7fffe9ae915e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffed316e45e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,6,0,Aman,"What is your name? | Alamat buffer: 0x7fffaf0a334e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffcef06900e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc77093a4e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff9ed2182e | Goodbye, AAAAAAAAA! | Linux",
+v5,11,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffcfad8d7ae | Goodbye, AAAAAAAAA! | Linux",
+v5,12,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffcd78c48ee | Goodbye, AAAAAAAAA! | Linux",
+v5,12,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffe81270b8e | Goodbye, AAAAAAAAA! | Linux",
+v5,12,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffd42bb0c1e | Goodbye, AAAAAAAAA! | Linux",
+v5,12,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffcb7e52e8e | Goodbye, AAAAAAAAA! | Linux",
+v5,12,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffeb076f8ae | Goodbye, AAAAAAAAA! | Linux",
+v5,12,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffc1720053e | Goodbye, AAAAAAAAA! | Linux",
+v5,12,7,0,Aman,"What is your name? | Alamat buffer: 0x7fffe81f32ee | Goodbye, AAAAAAAAA! | Linux",
+v5,12,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffd92e0040e | Goodbye, AAAAAAAAA! | Linux",
+v5,12,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffeea170fde | Goodbye, AAAAAAAAA! | Linux",
+v5,12,10,0,Aman,"What is your name? | Alamat buffer: 0x7fff50e2028e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffe7355f1be | Goodbye, AAAAAAAAA! | Linux",
+v5,15,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffc9efffc7e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffcd5c6599e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffe7b08558e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffc4d7ecbae | Goodbye, AAAAAAAAA! | Linux",
+v5,15,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffd88acf49e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffd475364ce | Goodbye, AAAAAAAAA! | Linux",
+v5,15,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffe448cfade | Goodbye, AAAAAAAAA! | Linux",
+v5,15,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff9e98fb4e | Goodbye, AAAAAAAAA! | Linux",
+v5,15,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffd02b50b4e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffd4fe4665e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffe7ff5bfce | Goodbye, AAAAAAAAA! | Linux",
+v5,20,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffceb76817e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffd8a3e1cce | Goodbye, AAAAAAAAA! | Linux",
+v5,20,5,0,Aman,"What is your name? | Alamat buffer: 0x7fff9e6bed0e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,6,0,Aman,"What is your name? | Alamat buffer: 0x7fff0abd457e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffd2ef21d4e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc5078260e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,9,0,Aman,"What is your name? | Alamat buffer: 0x7fff9ace6e5e | Goodbye, AAAAAAAAA! | Linux",
+v5,20,10,0,Aman,"What is your name? | Alamat buffer: 0x7fffe699327e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffee0083b0e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,2,0,Aman,"What is your name? | Alamat buffer: 0x7fff7612ab6e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffe87ea2ace | Goodbye, AAAAAAAAA! | Linux",
+v5,30,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffe706d207e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffee1c9663e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffe1fc4351e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffc6ad284ee | Goodbye, AAAAAAAAA! | Linux",
+v5,30,8,0,Aman,"What is your name? | Alamat buffer: 0x7fff72bf15ce | Goodbye, AAAAAAAAA! | Linux",
+v5,30,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffe9c2cba7e | Goodbye, AAAAAAAAA! | Linux",
+v5,30,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffd39c2944e | Goodbye, AAAAAAAAA! | Linux",
+v5,60,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffc377aaace | Goodbye, AAAAAAAAA! | Linux",
+v5,60,2,0,Aman,"What is your name? | Alamat buffer: 0x7fffc8318bae | Goodbye, AAAAAAAAA! | Linux",
+v5,60,3,0,Aman,"What is your name? | Alamat buffer: 0x7ffccf48be0e | Goodbye, AAAAAAAAA! | Linux",
+v5,60,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffd6ec81c2e | Goodbye, AAAAAAAAA! | Linux",
+v5,60,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffd301a2f8e | Goodbye, AAAAAAAAA! | Linux",
+v5,60,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffe837e67ce | Goodbye, AAAAAAAAA! | Linux",
+v5,60,7,0,Aman,"What is your name? | Alamat buffer: 0x7ffd5df93f2e | Goodbye, AAAAAAAAA! | Linux",
+v5,60,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc634b60ee | Goodbye, AAAAAAAAA! | Linux",
+v5,60,9,0,Aman,"What is your name? | Alamat buffer: 0x7fffefacd2ee | Goodbye, AAAAAAAAA! | Linux",
+v5,60,10,0,Aman,"What is your name? | Alamat buffer: 0x7ffefaae068e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,1,0,Aman,"What is your name? | Alamat buffer: 0x7ffefcc1e21e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,2,0,Aman,"What is your name? | Alamat buffer: 0x7ffd401fde5e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,3,0,Aman,"What is your name? | Alamat buffer: 0x7fff9babe09e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,4,0,Aman,"What is your name? | Alamat buffer: 0x7ffc45f9909e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,5,0,Aman,"What is your name? | Alamat buffer: 0x7ffe8dba4e3e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,6,0,Aman,"What is your name? | Alamat buffer: 0x7ffd9dc1dece | Goodbye, AAAAAAAAA! | Linux",
+v5,120,7,0,Aman,"What is your name? | Alamat buffer: 0x7fff2daab26e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,8,0,Aman,"What is your name? | Alamat buffer: 0x7ffc11b22e4e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,9,0,Aman,"What is your name? | Alamat buffer: 0x7ffee10c361e | Goodbye, AAAAAAAAA! | Linux",
+v5,120,10,0,Aman,"What is your name? | Alamat buffer: 0x7fff65b8d67e | Goodbye, AAAAAAAAA! | Linux",
